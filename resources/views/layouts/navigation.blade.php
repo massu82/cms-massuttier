@@ -10,34 +10,34 @@
                     </a>
                 </div>
 
-                <!-- Public Links -->
+                <!-- Public Links
                 <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
                     <x-nav-link :href="route('home')" :active="request()->routeIs('home')">
                         {{ __('Inicio') }}
-                    </x-nav-link>
-                    <x-nav-link :href="route('portafolio.index')" :active="request()->routeIs('portafolio.*')">
-                        {{ __('Portafolio') }}
-                    </x-nav-link>
-                    <x-nav-link :href="route('servicios.index')" :active="request()->routeIs('servicios.*')">
-                        {{ __('Servicios') }}
-                    </x-nav-link>
-                    <x-nav-link :href="route('clientes.index')" :active="request()->routeIs('clientes.*')">
-                        {{ __('Clientes') }}
-                    </x-nav-link>
-                </div>
+                </x-nav-link>
+                <x-nav-link :href="route('portafolio.index')" :active="request()->routeIs('portafolio.*')">
+{{ __('Portafolio') }}
+                </x-nav-link>
+                <x-nav-link :href="route('servicios.index')" :active="request()->routeIs('servicios.*')">
+{{ __('Servicios') }}
+                </x-nav-link>
+                <x-nav-link :href="route('clientes.index')" :active="request()->routeIs('clientes.*')">
+{{ __('Clientes') }}
+                </x-nav-link>
+            </div>-->
 
                 <!-- Admin Links (solo si logueado) -->
                 @auth
                     <div class="hidden space-x-8 sm:-my-px sm:ml-6 sm:flex">
                         <x-nav-link :href="route('admin.clientes.index')" :active="request()->is('admin/clientes*')">
-                            {{ __('Admin Clientes') }}
+                            {{ __('Clientes') }}
                         </x-nav-link>
                         <x-nav-link :href="route('admin.servicios.index')" :active="request()->is('admin/servicios*')">
-                            {{ __('Admin Servicios') }}
+                            {{ __('Servicios') }}
                         </x-nav-link>
                         <x-nav-link :href="route('admin.portafolios.index')"
                                     :active="request()->is('admin/portafolios*')">
-                            {{ __('Admin Portafolios') }}
+                            {{ __('Portafolio') }}
                         </x-nav-link>
                     </div>
                 @endauth
@@ -77,9 +77,7 @@
                     <x-nav-link :href="route('login')" :active="request()->routeIs('login')">
                         {{ __('Iniciar sesión') }}
                     </x-nav-link>
-                    <x-nav-link :href="route('register')" :active="request()->routeIs('register')">
-                        {{ __('Registrarse') }}
-                    </x-nav-link>
+
                 @endauth
             </div>
 
@@ -157,9 +155,7 @@
                 <x-responsive-nav-link :href="route('login')" :active="request()->routeIs('login')">
                     {{ __('Iniciar sesión') }}
                 </x-responsive-nav-link>
-                <x-responsive-nav-link :href="route('register')" :active="request()->routeIs('register')">
-                    {{ __('Registrarse') }}
-                </x-responsive-nav-link>
+
             @endauth
         </div>
     </div>

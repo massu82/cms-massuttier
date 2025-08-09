@@ -10,6 +10,10 @@ use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\Admin\ClienteController as ACliente;
 use App\Http\Controllers\Admin\ServicioController as AServicio;
 use App\Http\Controllers\Admin\PortafolioController as APortafolio;
+use App\Http\Controllers\ContactController;
+
+Route::post('/contacto', [ContactController::class, 'send'])->name('contact.send');
+
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
